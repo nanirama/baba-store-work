@@ -1,6 +1,6 @@
 {
   "rewrites": [
-    { "source": "/admin", "destination": "https://admin-baba-store-work.vercel.app/" },
-    { "source": "/admin/:path*", "destination": "https://admin-baba-store-work.vercel.app/:path*" }
+    { "source": "/admin", "destination": "https://admin.baba-store-work.vercel.app" },
+    { "source": "/admin/:path*", "destination": "https://admin.baba-store-work.vercel.app/:path*" }
   ]
 }
